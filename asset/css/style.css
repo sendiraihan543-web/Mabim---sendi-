@@ -1,0 +1,76 @@
+*{
+    box-sizing:border-box;
+    font-family: ;
+}
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#4f46e5, #91b4d6ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+/* content */
+.login-class{
+    background:#ffffff;
+    padding:40px;
+    width:330px;
+    border-radius:20px;
+    box-shadow:0 10px 25px  rgba(0,0,0,0.15);
+}
+.judul-login{
+    text-align:center;
+    color:;
+}
+label{
+    font-size:14px;
+}
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+.login-button:hover{
+    background:#06b6d4;
+    width:100%;
+    padding:10px;
+    color:white;
+    border:none;
+    border-radius:6px;
+
+}
+
+.notification{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    display: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: slideIn 0.4s ease;
+    z-index: 1000;
+}
+
+.notification.success{
+    background: #22c55e;
+}
+
+.notification.error{
+    background: #ef4444;
+}
+
+@keyframes slideIn{
+    from{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
